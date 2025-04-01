@@ -1,0 +1,9 @@
+es:
+  hello: "Hola mundo"
+  products:
+    index:
+      title: "Productos"
+
+  product_emailer:
+    in_stock:
+      subject: "Tenemos de nuevo!"

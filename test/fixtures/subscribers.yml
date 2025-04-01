@@ -1,0 +1,9 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+david:
+  product: tshirt
+  email: dwilliams@dtw-consulting.com
+
+chris:
+  product: tshirt
+  email: dave.williams@nucor.com
